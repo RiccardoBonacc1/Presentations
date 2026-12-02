@@ -1,0 +1,67 @@
+# Builds every Slidev deck in this repo (each folder with a package.json, e.g. AIP/)
+# and publishes them to GitHub Pages on every push to main.
+#   https://<username>.github.io/<repo>/        list of talks
+#   https://<username>.github.io/<repo>/AIP/    the AIP 2026 talk
+# One-time setup on GitHub: Settings -> Pages -> Source: "GitHub Actions".
+name: Deploy slides
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: lts/*
+
+      - name: Build every deck
+        env:
+          # the browser is only needed for PDF export, not for building the site
+          PLAYWRIGHT_SKIP_BROWSER_DOWNLOAD: '1'
+          REPO: ${{ github.event.repository.name }}
+        run: |
+          set -e
+          SITE="$GITHUB_WORKSPACE/_site"
+          mkdir -p "$SITE"
+          printf '%s\n' '<!doctype html><meta charset="utf-8"><title>Presentations</title>' \
+            '<h1>Presentations</h1><ul>' > "$SITE/index.html"
+          for pkg in */package.json; do
+            deck=$(dirname "$pkg")
+            (cd "$deck" && npm install && npx slidev build --base "/$REPO/$deck/" --out "$SITE/$deck")
+            echo "<li><a href=\"$deck/\">$deck</a></li>" >> "$SITE/index.html"
+            # GitHub Pages only uses the 404 page at the site root; give it the first
+            # deck's, so reloading on a slide (e.g. .../AIP/7) still opens that slide
+            [ -f "$SITE/404.html" ] || cp "$SITE/$deck/404.html" "$SITE/404.html"
+          done
+          echo '</ul>' >> "$SITE/index.html"
+
+      - uses: actions/configure-pages@v5
+
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4

@@ -1,0 +1,9 @@
+node_modules
+.DS_Store
+dist
+*.local
+.vite-inspect
+.remote-assets
+components.d.ts
+# old PDF export of the slides (not needed for the site)
+slides-export.pdf

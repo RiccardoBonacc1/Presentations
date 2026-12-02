@@ -1,0 +1,9 @@
+/* Maths in a slide title (e.g. "What is a $\Xi_{cc}^{++}$?") has a superscript and
+   subscript that make the title line taller, so the blue title bar grew and the
+   logos looked pushed up. Negative vertical margins stop the maths from adding
+   to the line height; it still draws above and below the line as normal. */
+.slidev-layout h1 .katex {
+  display: inline-block;
+  margin-top: -0.4em;
+  margin-bottom: -0.4em;
+}
