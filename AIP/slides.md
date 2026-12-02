@@ -310,6 +310,8 @@ layoutClass: gap-16 !grid-cols-[1fr_3fr]
 layout: iframe-right
 url: https://explore-lhcb.web.cern.ch/#/en/tour/velo
 preload: True
+# shown instead of the live page in `npm run export` only: a screenshot of the view you want
+printImage: /images/velo-view.png
 ---
 
 # The VELO

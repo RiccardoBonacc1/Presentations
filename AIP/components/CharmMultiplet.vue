@@ -1,6 +1,6 @@
 <script setup lang="ts">
 import { computed, onUnmounted, ref, watch } from 'vue'
-import { useIsSlideActive, useSlideContext } from '@slidev/client'
+import { useIsSlideActive, useNav, useSlideContext } from '@slidev/client'
 
 // The SU(4) spin-1/2 baryon 20-plet as three stacked charm layers: the light
 // octet (C = 0), the singly-charmed states (C = 1) and the doubly-charmed
@@ -72,7 +72,9 @@ const FOCAL = 1400
 const active = useIsSlideActive()
 const { $renderContext } = useSlideContext()
 const reduced = typeof matchMedia === 'function' && matchMedia('(prefers-reduced-motion: reduce)').matches
-const live = computed(() => !reduced && ['slide', 'presenter'].includes($renderContext.value))
+// the PDF/PNG export photographs each slide straight away, so it gets the end state
+const { isPrintMode } = useNav()
+const live = computed(() => !reduced && !isPrintMode.value && ['slide', 'presenter'].includes($renderContext.value))
 
 const t = ref(live.value ? 0 : 6)
 let raf = 0, t0 = 0

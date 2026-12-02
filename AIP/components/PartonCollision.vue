@@ -1,6 +1,6 @@
 <script setup lang="ts">
 import { computed, onUnmounted, ref, useId, watch } from 'vue'
-import { useIsSlideActive, useSlideContext } from '@slidev/client'
+import { useIsSlideActive, useNav, useSlideContext } from '@slidev/client'
 
 // Two Lorentz-contracted protons ("pancakes", seen side on) close in until they
 // partly overlap, and charm is made in the overlap at that moment. `sps`: one gluon from each proton meets at a single point and two cc̄
@@ -76,7 +76,9 @@ const SPECTATORS = [partons(11), partons(29)]
 const active = useIsSlideActive()
 const { $renderContext } = useSlideContext()
 const reduced = typeof matchMedia === 'function' && matchMedia('(prefers-reduced-motion: reduce)').matches
-const live = computed(() => !reduced && ['slide', 'presenter'].includes($renderContext.value))
+// the PDF/PNG export photographs each slide straight away, so it gets the end state
+const { isPrintMode } = useNav()
+const live = computed(() => !reduced && !isPrintMode.value && ['slide', 'presenter'].includes($renderContext.value))
 
 const clock = ref(0)
 const playStart = ref<number | null>(null)

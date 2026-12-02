@@ -1,6 +1,6 @@
 <script setup lang="ts">
 import { computed, onUnmounted, ref, useId, watch } from 'vue'
-import { useIsSlideActive, useSlideContext } from '@slidev/client'
+import { useIsSlideActive, useNav, useSlideContext } from '@slidev/client'
 
 // Two protons (the same blue "pancakes" with partons inside as PartonCollision.vue)
 // fly in along the beam line from either side and collide at (x, y). Charged
@@ -47,7 +47,9 @@ const TRACKS = [
 const active = useIsSlideActive()
 const { $renderContext } = useSlideContext()
 const reduced = typeof matchMedia === 'function' && matchMedia('(prefers-reduced-motion: reduce)').matches
-const live = computed(() => !reduced && ['slide', 'presenter'].includes($renderContext.value))
+// the PDF/PNG export photographs each slide straight away, so it gets the end state
+const { isPrintMode } = useNav()
+const live = computed(() => !reduced && !isPrintMode.value && ['slide', 'presenter'].includes($renderContext.value))
 
 const clock = ref(0)
 const playStart = ref<number | null>(null)
