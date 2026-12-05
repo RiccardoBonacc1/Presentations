@@ -31,12 +31,15 @@ duration: 15min
   <img src="./images/Lhcb-logo-new.svg" alt="LHCb" class="h-20" />
 </div>
 
+<!--
+[20 seconds]
+-->
+
 ---
 layout: two-cols
 layoutClass: gap-16
 clicks: 1
 ---
-
 
 # What is a $\Xi_{cc}^{++}$? 
 
@@ -49,9 +52,9 @@ Doubly-charmed baryon: baryon that contains two charm quarks (e.g. $\Xi_{cc}^{++
 
 - The $\Xi_{cc}^{+}$ ($ccd$) and $\Omega_{cc}^{+}$ ($ccs$) are also doubly-charmed,
 
-- With the observation of the $\Omega_{cc}^{+}$ recently in September by LHCb, the ground-state spin-$\frac{1}{2}$ family is now complete.
+- Recent observation of $\Omega_{cc}^{+}$ recently in September by LHCb.
 
-- An exciting new proposition to study their production.
+- An exciting new possibility to study their production.
 
 ::right::
 
@@ -61,10 +64,15 @@ Doubly-charmed baryon: baryon that contains two charm quarks (e.g. $\Xi_{cc}^{++
   <CharmMultiplet :step="$clicks >= 1 ? 3 : 0" />
 </div>
 
-<!-- 
-- From the title you might be wondering what a Xicc++ even is, it is what we call a doubly charmed baryon that contains two charm quarks plus an additional up quark. You can describe it as part of an SU(4) ground state 20-plet, along with its fellow Xicc+ composed of two charms and a down quark and finally the omegacc+ containing two charms and a strange quark, which you may have heard recently discovered by LHCb just as of late in September.
-- With the omega's discoverery the whole ground state family is complete, and this leads to the intriging possibility to use them to probe heavy-quark production and hadronisation in QCD through their production.
- -->
+<!--
+[30 seconds]:
+
+- Doubly-charmed baryon meaning,
+
+- Other examples,
+
+- Interesting to study their production.
+-->
 
 ---
 
@@ -72,7 +80,9 @@ Doubly-charmed baryon: baryon that contains two charm quarks (e.g. $\Xi_{cc}^{++
 
 - Doubly-charmed baryons require at least the production of two $c\bar{c}$ quark pairs,
 
-- Owing to the large $c$ quark mass ($m_{c}$ ~ $1.27 \ \text{GeV}$), a $c\bar{c}$ pair is produced in the pertubative regime of QCD:
+- $c\bar{c}$ pairs are produced in the pertubative regime of QCD, due to the $c$ quark mass ($m_{c}$ ~ $1.27 \ \text{GeV}$), 
+
+For a proton-proton ($pp$) collision like the ones at LHCb, LO mechanisms for $c\bar{c}$ production:
 
 <div class="grid grid-cols-3 gap-6 mt-2">
 <div>
@@ -89,18 +99,22 @@ Doubly-charmed baryon: baryon that contains two charm quarks (e.g. $\Xi_{cc}^{++
 </div>
 </div>
 
-For a proton-proton ($pp$) collision like the ones at LHCb:
+- **Where are the $c\bar{c}$ pairs produced in the $pp$ transverse plane?** 
 
-- **Can we differentiate where those two $c\bar{c}$ quark pairs are produced in the transverse plane in the $pp$ system / where this parton interaction takes place?**
-
-- **Can we find the answer through $\Xi_{cc}^{++}$ production?**
+- **Can't look at the quark level $\Rightarrow$ look at  $\Xi_{cc}^{++}$ production.**
 
 <!--
-- But why look into its production. Doubly-charmed baryons are baryons composed of 2 charm quarks, and because of the large masses of the charm quarks, around 1.27 GeV, the production of a ccbar pair must be produced through the perturbative QCD regime, where the Lowest order diagrams dominate,
-- At the energy of ccbar production, you can commonly classify the ccbar production into three mechanisms: Pair creation, Flavour excitation and Gluon splitting,
-- For a Xicc++ to be produced it requires at-least two of these perturbatively produced ccbar pairs, but this lead to the natural question.
-- For a proton proton collision like the ones at the LHCb, where protons are effectively Lorentz-contracted pancakes in the z direction, can we tell where exactly in the transverse plane of the colliding protons the parton interactions take place?
-- From confinement we only see the colourless states, and we can not directly probe the quark level. Although can we look at Xicc production to answer the question instead.
+[60 seconds]
+
+- Require two ccbar pairs,
+
+- Must also be perturbatively produced,
+
+- Common pp to ccbar production mechanisms,
+
+- Where in the transverse plane are these ccbar pairs formed / where do the parton interactions take place,
+
+- Look at Xicc production.
 -->
 
 ---
@@ -113,9 +127,9 @@ clicks: 4
 
 <!-- All text to the left: -->
 
-$\Rightarrow$ Use Doubly-charmed baryon production as an interesting probe.
+We can define two $\Xi_{cc}^{++}$ production mechanisms:
 
-- Requires at least two $c\bar{c}$ pairs,
+<div v-click.mount="3"> 
 
 - Look at Doubly-charmed baryon production as a function of the number of parton-parton interactions ($N_\text{MPI}$),
 
@@ -128,6 +142,9 @@ $$
 $$
 \sigma(\Xi_{cc}^{++})_{DPS} \propto N_\text{MPI}(N_\text{MPI}-1)
 $$
+</div>
+
+
 
 
 <!-- This animation to the right:
@@ -174,16 +191,23 @@ $$
 </style>
 
 <!--
-- We obviously can not observe properties of the charm quark, as we only observe colourless hadrons after confinement,
-- Although we can use the production of doubly charmed baryons as an iteresting probe, as they require two perturbative ccbar pairs and therefore their production is steered by the production mechanisms of the ccbar pair.
-- We can define two different production mechanism for a supposed Xicc++.
-- The first is defined as Single parton scattering or SPS. Here when a proton collides head on with another proton, a parton, or in this case a gluon from each proton interacts in a single spot in the transverse plane, which then forms a two ccbar pairs, all allowed in a perturbative regime. Therefore 1 hard parton interaction forms a single Xicc++,
-- We then could also have two roughly independent parton interactions, for example two partons from each proton interacting with each other to form two independent ccbar pairs. This process can be defined as Double parton scattering or DPS and if close enough in the transverse plane these too could form a Xicc++. Therefore 2 hard parton interactions form a single Xicc++.
-- We could therefore look at the number of parton-parton interactions as an observable in order to disinguish the two production mechanisms.
-- [click 3] The cross section of those Xicc that are produced SPS are therefore proportional to roughly how many parton interactions there were, one to one.
-- The cross section of those Xicc that are produced DPS are then also roughly quadratic, two independent parton interactions required to produce a single Xicc.
-- It is often thought this DPS contribution is negligible as it goes like almost the product of two cross sections, and it requires the ccbar pairs in close proximity to form a Xicc++ baryon. Although charm production is so large at the LHC so ther DPS mechanism becomes competetive.
-- [click 4] So this lead to the natural question, which specific production mechanism dominates Xicc production.
+[150 seconds]
+
+- Define two production mechanisms for a Xicc++,
+
+- SPS: two charms formed from a single interaction from a parton from each proton, which then forms a Xicc++,
+
+- Also have DPS: two charms formed from the interaction of two partons from each proton, which then forms a Xicc++,
+
+- DPS often though of as a negligible contribution, requires charm quarks to be produced close enough. Production scales like the cross section of two independent ccbar cross sections.
+
+- Charm quarks so copiously produced at the LHC, DPS begins to be a non-negligible contribution.
+
+- Distinguish both mechanisms by looking at there production as a function of the number of parton-parton interactions or N_MPI.
+
+- SPS: one iteraction for one Xicc++,
+
+- DPS: two iteractions for one Xicc++.
 -->
 
 ---
@@ -194,23 +218,18 @@ layoutClass: gap-16
 # Ratio measurement vs Multiplicity
 
 <!-- This is the left side: -->
-This trend with $\Xi_{cc}^{++}$ candidates from $pp$ collision, has been simulated with $\text{P}{\small\text{YTHIA}}\,8$ in a previous paper ([arXiv:2205.15681v2](https://arxiv.org/pdf/2205.15681)):
 
-- Measured the $\sigma(\Xi_{c c}^{++})_{SPS \ or \ DPS}$ relative to a singly-charmed hadron.
+- Measured the $\sigma(\Xi_{c c}^{++})$ relative to a singly-charmed hadron.
 
 $$
 \mathrm{R} \equiv \frac{\sigma\left(\Xi_{c c}^{++}\right)_{SPS \ or \ DPS}}{\sigma\left(\text{Singly-charmed hadron}\right)}_{SPS},
 $$
 
-- Singly-charmed hadrons ($\Lambda_{c}^{+}$ baryon ($cds$) or $D^{+}$ meson ($c\bar{d}$)), needs 1 $c\bar{c}$ pair $\rightarrow$ SPS produced.
+- Singly-charmed hadrons ($\Lambda_{c}^{+}$ ($cds$) or $D^{+}$ ($c\bar{d}$)) 
 
-<!-- This is the right side: -->
-::right::
+$\rightarrow$ needs 1 $c\bar{c}$ pair $\rightarrow$ SPS produced.
 
-<div class="mt-[84px]">
-
-For example:
-
+For example compare $\Xi_{cc}^{++}$ to $D^{+}$ production:
 <div class="grid grid-cols-2">
 
 $$
@@ -222,6 +241,14 @@ $$
 $$
 
 </div>
+
+<!-- This is the right side: -->
+::right::
+
+<div class="mt-[84px]">
+
+This trend with $\Xi_{cc}^{++}$ candidates from $pp$ collision, has been simulated with $\text{P}{\small\text{YTHIA}}\,8$ in a previous paper ([arXiv:2205.15681v2](https://arxiv.org/pdf/2205.15681)):
+
 
 <div class="relative w-fit mx-auto">
   <img src="./images/ratiovsnmpi.png" alt="Ratio vs N_MPI" class="h-[250px]" />
@@ -237,142 +264,160 @@ $$
 
 </div>
 
-
 <!--
-- Instead of looking at the direct Xicc cross section versus number of parton interactions, we can instead look at the relative ratio when compared to a singly-charmed hadron.
+[90 seconds]
 
-- An example of these single charmed hadrons is a Lambdac+ baryon or a D+ meson, as like it sounds are hadrons containing only a single charm quark.
+- Instead prefer relative ratio vs N_MPI defined as R,
 
-- This also means that they only require one ccbar pair, and are therefore only from a single parton interaction or SPS in nature.
+- Singly charmed hadron must be produced SPS, only needs 1 ccbar,
 
-- This allows us to now decompose the $\Xi_{cc}^{++}$ candidates into either a linear DPS component or a flat SPS component.
+- Now DPS is linear, SPS is flat,
 
-- This can be seen through proton proton collisions on Pythia, which allow for different models for the corresponding Xicc candidates to be produced via SPS or DPS through altering the allowed hard processes. It also includes Xicc outputs produced from the GenXicc generator, which is a fixed matrix element which only allows gluon gluon or gluon charm to Xicc candidates, which inherently forces it to be SPS.
+- Expectation are validated via Pythia in a previous paper,
 
-- Looking at this relative ratio of Xicc to D+ production one can easily decompose DPS from SPS and moreso, as this is simulation is within the pseudo-rapidity region of 2 to 4.5, also hopefully disentangle this in real LHCb data.
+- Displays linear trend of DPS candidates, and flat trend of SPS candidates.
 
-- Although the exact number of parton interactions is not something that is measurable and only exists in simulation, perhaps there is another correlated variable that is measurable.
- -->
+- Need a measurable observable for the N_MPI term.
+-->
+
 ---
 layout: two-cols
-layoutClass: gap-16 !grid-cols-[1fr_3fr]
+layoutClass: gap-16
 ---
 
 # The LHCb detector
 
-- One of the detectors at LHC located at CERN,
+- Contains a sub-detector known as the Vertex Locator or VELO,
 
-- Designed to observe hadrons with $b$ and $c$ quarks.
+- Comprised of Silicon sensors which registers a hit when a charged track passes through them,
 
-- More importantly for this study, the LHCb contains a subdetector known as the Vertex Locator or VELO,
+<div v-click.mount="2">
 
-- Located right where the proton-proton bunches collide
+- Allows us to count specifically the amount of charged final state particles that come from a single $pp$ collision $\Rightarrow$ $N_\text{Charged}$,
+
+- Can look at the $pp$ collision the $\Xi_{cc}^{++}$ candidates came from and count $N_\text{Charged}$,
+
+- Can also count those going forward ($N_\text{Forward}$) and backward ($N_\text{Backward}$).
+</div>
+
+
 
 <!-- This is the right side: -->
 ::right::
 
 <div class="mt-[84px]">
 
-<div class="relative w-fit mx-auto">
-  <img src="./images/detector.png" alt="The LHCb detector" class="max-h-[380px]" />
-  <!-- on click, circle the VELO; the overlay uses the image's own pixel coordinates (1024 x 790) -->
-  <svg v-click class="velo-ring absolute inset-0 w-full h-full overflow-visible pointer-events-none" viewBox="0 0 1024 790">
-    <ellipse cx="112" cy="432" rx="62" ry="42" pathLength="1" />
-  </svg>
-  <!-- next click: two protons fly in along the beam pipe (y = 438) and collide in the VELO (x = 118) -->
-  <BeamCollision v-click :play="$clicks >= 2" :x="118" :y="438" class="absolute inset-0 w-full h-full" />
-</div>
+<!-- the detector video (screen recording cut to start at 6 s and compressed; the full one is images/lhcb-detector-original.webm): shows its first frame, plays on click 1 -->
+<PlayOnClick :play="$clicks >= 1">
+  <video src="./images/lhcb-detector.webm" muted playsinline preload="auto" class="w-full max-h-[380px] rounded" />
+</PlayOnClick>
 
 </div>
 
-<style>
-.velo-ring ellipse {
-  fill: none;
-  stroke: #d9362b;
-  stroke-width: 7;
-  /* draws itself in when the click reveals it */
-  stroke-dasharray: 1;
-  stroke-dashoffset: 1;
-  transition: stroke-dashoffset 0.8s ease-out 0.1s;
-}
-.velo-ring:not(.slidev-vclick-hidden) ellipse {
-  stroke-dashoffset: 0;
-}
-</style>
-<!-- 
-- Now seems to be a good point to talk about the LHCb detector, which is one of the detectors on the LHC's ring. It is located in Geneva in Switzerland at CERN.
-- It is a single-arm forward detector designed to observe hadrons containing beauty and charm quarks.
-- The detector is made up of two Ring imaging Cherenkov detectors or RICH detectors useful for identifying final state charged particles. It also contains an electron and hadron calorimeter, useful for measuring the energy deposits left when a final state particle passes.
-- More importantly for this study, the LHCb contains a subdetector known as the Vertex Locator or VELO, which is comprised of Silicon sensors which register a hit when a charged track passes through them.
+<!--
+[60 seconds]
+
+- LHCb is a forward arm detector designed to measure heavy hadrons.
+
+- VELO detector located where pp collisions occur (start video),
+
+- We can count the amount of charged final state particles that come from a single pp collision -> Ncharged,
+
+- Can look at the pp collision that made a Xicc++ and count the Ncharged variable.
+
+- Can count also those going forward  and backward.
 -->
 
 ---
-layout: iframe-right
-url: https://explore-lhcb.web.cern.ch/#/en/tour/velo
-preload: True
-# shown instead of the live page in `npm run export` only: a screenshot of the view you want
-printImage: /images/velo-view.png
+layout: two-cols
+layoutClass: gap-16
 ---
 
-# The VELO
-<!-- Could also use this for the url https://hepsw.org/#/lhcb -->
-<!-- PV resolution: 13 um in x,y and 71 um in z for a 25-track PV, 2011 data (LHCb VELO performance, JINST 9 (2014) P09007, arXiv:1405.7808); it improves with more tracks per PV -->
-- Comprised of Silicon sensors which register a hit when a charged track passes through them,
+# Ratio measurement vs Multiplicity
 
-- Tracks can be traced back to the $pp$ collision they came from (the primary vertex (PV)), located to $\mathcal{O}(10\,\mu\text{m})$
+<!-- This is the left side: -->
 
-- Allows us to count specifically the amount of charged final state particles that come from a single $pp$ collision $\Rightarrow$ denoted as $N_\text{Charged}$.
+New multiplicity proxy = $N_\text{Charged} \propto N_\text{MPI}$
 
-- Can split into forward ($N_\text{Forward}$) and backward ($N_\text{Backward}$) tracks as well.
+Can assert this new proxy for $\Xi_{cc}^{++}$ to $D^{+}$ production:
+<div class="grid grid-cols-2">
 
+$$
+\frac{\sigma(\Xi_{cc}^{++})_{DPS}}{\sigma(D^{+})_{SPS}} \propto N_\text{Charged}
+$$
 
-<v-click>
-
-<!-- the plot with its two points beside it, in the space under the bullets -->
-<div class="flex items-center gap-4 mt-3">
-<img src="./images/ratiovsnch.png" alt="Ratio vs N_Charged in Pythia 8" class="h-[150px] shrink-0" />
-<div class="velo-side">
-
-- On average, $N_\text{Charged} \propto N_\text{MPI}$
-
-- $\text{P}{\small\text{YTHIA}}\,8$ simulations show this as well!
+$$
+\frac{\sigma(\Xi_{cc}^{++})_{SPS}}{\sigma(D^{+})_{SPS}} \propto 1
+$$
 
 </div>
+
+
+ 
+<!-- This is the right side: -->
+::right::
+
+<div class="mt-[84px]">
+
+This trend with $\Xi_{cc}^{++}$ candidates from $pp$ collision, has been simulated with $\text{P}{\small\text{YTHIA}}\,8$ in a previous paper ([arXiv:2205.15681v2](https://arxiv.org/pdf/2205.15681)):
+
+
+<div class="relative w-fit mx-auto">
+  <img src="./images/ratiovsnch.png" alt="Ratio vs N_MPI" class="h-[250px]" />
+  <!-- arrow to the N_MPI axis label; the box sits on the plot's bottom-right corner -->
+  <svg v-click class="absolute right-0 bottom-0 overflow-visible pointer-events-none" width="200" height="80" viewBox="0 0 200 80">
+    <path d="M150,112 C140,96 150,84 163,76" class="fill-none stroke-red-600 stroke-2" />
+    <path d="M163,76 l-11,1 m11,-1 l-4,10" class="fill-none stroke-red-600 stroke-2" />
+    <text x="150" y="128" text-anchor="middle" class="fill-red-600 text-[14px] font-bold">We can measure this!</text>
+  </svg>
 </div>
 
-</v-click>
+- Easily disentangle the mechanisms now!
 
-<style>
-/* tighter bullets on this slide only, to make room for the plot */
-li, li p { margin-top: 0.15rem !important; margin-bottom: 0.15rem !important; }
-ul { margin-top: 0.15rem !important; margin-bottom: 0.15rem !important; }
-</style>
+</div>
 
-<!-- 
-- As I said before the VELO uses Silicon sensor to register charged track hits which passes through them, which allows one the ability to count specifically the amount of final-state charged particles which come from a single $pp$ or PV point, and we can denote that as NCharged.
-- We can also break it up into those going forward and backward which is useful as we can isolate specifically this DPS to SPS effect as opposed to some other effect that affects based on pseudorapidity,
-- Logically it make sense that more parton–parton interactions mean more partons in the final state, which shower and hadronise into more particles.
-- Moving back to trying to distinguish the two Xicc production mechanisms SPS to DPS, we can now look at the same plot as before which shows this ratio measurment now as a function of the number of charged tracks recorded at LHCb.
-- We now have a potential measurment!
- -->
+<!--
+[60 seconds]
+
+- Going back to the relative ratio vs N_MPI, we now can define a new proxy -> N_Charged,
+
+- Expectation are validated again now via Pythia using the new N_Charged observable instead ,
+
+- Displays linear trend of DPS candidates, and flat trend of SPS candidates.
+
+- This is a measurable term now!
+-->
 
 ---
 
-# The Plan
+# The Measurement
 
 <div class="text-center mt-4">
 
-Using LHCb data collected in Run 2 (2018) and Run 3 LHCb data:
+Using LHCb data collected in Run 2 (2018) and Run 3 (2024-2026):
 
-Calculate a ratio of production cross sections in bins of $N_\text{Charged}$ for the following two modes:
+Calculate a ratio of production cross sections in bins of $N_\text{Charged}$ looking through two hadronic modes:
 
 </div>
 
-<!-- one ratio for both modes: the yield fraction (orange) times the efficiency fraction (blue) -->
-<div class="flex items-center justify-center gap-3 mt-3 mb-8 text-xl">
+<!-- one ratio for both modes: the cross-section ratio (grey), and on click how it is measured:
+     the yield fraction (orange) times the efficiency fraction (blue) -->
+<div class="flex items-center justify-center gap-3 mt-3 mb-8 text-lg">
 <div>
 
 $R_{\,\text{bin } i} =$
+
+</div>
+<div class="ratio-box xsec">
+
+$\displaystyle \frac{\sigma(\Xi_{cc}^{++}) \times \mathcal{B}(\Xi_{cc}^{++} \text{decay mode})}{\sigma(\Lambda_c^{+}\ \text{or}\ \Xi_c^{+})}$
+
+<div class="ratio-tag">production cross sections</div>
+</div>
+<div v-click="2" class="flex items-center gap-3">
+<div>
+
+$=$
 
 </div>
 <div class="ratio-box yields">
@@ -391,6 +436,7 @@ $\times$
 $\displaystyle \frac{\varepsilon(\Lambda_c^{+}\ \text{or}\ \Xi_c^{+})}{\varepsilon(\Xi_{cc}^{++})}$
 
 <div class="ratio-tag">reconstruction efficiency</div>
+</div>
 </div>
 </div>
 
@@ -416,17 +462,16 @@ $$
 $$
 
 </div>
+<div v-click="1" class="divider col-start-2 row-start-2 row-span-2" />
 
-<div class="divider col-start-2 row-start-2 row-span-2" />
-
-<div>
+<div v-click="1">
 
 $$
 \Xi_{cc}^{++} \to \Lambda_c^{+}\,(\to pK^-\pi^+)\;K^-\pi^+\pi^+
 $$
 
 </div>
-<div>
+<div v-click="1">
 
 $$
 \Xi_{cc}^{++} \to \Xi_c^{+}\,(\to pK^-\pi^+)\;\pi^+
@@ -435,8 +480,8 @@ $$
 </div>
 
 <!-- a sketch of each decay chain, under its equation -->
-<div class="h-[80px]"><DecayTopology mode="lc" /></div>
-<div class="h-[80px]"><DecayTopology mode="xic" /></div>
+<div v-click="1" class="h-[80px]"><DecayTopology mode="lc" /></div>
+<div v-click="1" class="h-[80px]"><DecayTopology mode="xic" /></div>
 
 </div>
 
@@ -451,65 +496,168 @@ $$
   margin: 0 auto;
   border-left: 2px solid #9ca3af;
 }
-.ratio-box {
-  position: relative;
-  padding: 0.1rem 0.9rem;
-  border: 2px solid var(--box);
-  border-radius: 0.6rem;
-  background: color-mix(in srgb, var(--box) 8%, transparent);
-}
-.ratio-box p { margin: 0; }
-.ratio-box.yields { --box: #e0662b; }
-.ratio-box.eff { --box: #2f5fd6; }
-/* the label under each box */
-.ratio-tag {
-  position: absolute;
-  top: 100%;
-  left: 50%;
-  transform: translateX(-50%);
-  margin-top: 0.2rem;
-  white-space: nowrap;
-  font-size: 0.95rem;
-  font-weight: 600;
-  color: var(--box);
-}
+/* .ratio-box / .ratio-tag (the coloured boxes) are in style.css, as slide 9 uses them too */
 </style>
 
-<!-- 
-- So the plan is to measure two different hadronic decay modes of the Xicc, the one going to a singly heavy Lambdac+ and the on going to the singly heavy Xic+.
-- For each mode, we must isolate the yields of Xicc in bins of the number of charged tracks, remembering how this is a proxy for the number of parton-parton interactions, and then we must also calculate an efficiency for us to reconstruct the Xicc candidate in each mode.
-- For each respective mode we must also calculate the corresponding prompt singly-heavy hadron yields of the prompt Lambdac+ and Xic+, here if anyone is unsure clarifying prompt meaning those produced directly from the $pp$ collision and opposed to secondaries like those that decay from lambda b and Xicb,
-- Moreover, the choice
+<!--
+[90 seconds]
+
+- Using LHCb data,
+
+- Calculate production ratio of Xicc vs Lc+ and another vs Xic+ in bin of N_Charged
+
+- Interesting to compare as the trends should be similar, and only would differ from other affects, like for e.g. strangeness enhancement,
+
+- Look through two different Xicc hadronic decay modes respectively as well, this is to cancel the branching ratio from the Lc+ and Xic+ production from the top and bottom,
+
+- Measurement really two parts: Measuring yields and calculating the efficiency of our reconstruction.
 -->
 
 ---
 clicks: 1
 ---
 
-# Measured Yields
+# Run 2 Measurement
+<div class="absolute top-[112px] right-5 text-base">
+<div class="ratio-box yields">
 
-- Apply a simple selection based on detector and generator level variables (includes a boosted decision tree):
+$\displaystyle \frac{N(\Xi_{cc}^{++})}{N(\Lambda_c^{+}\ \text{or}\ \Xi_c^{+})}$
 
-- Perform a maximum liklihood (ML) fit in bins of $N_\text{Charged}$ (and also $N_\text{Forward}$ and $N_\text{Backward}$):
+</div>
+</div>
 
-e.g. ML fit of $\Xi_{cc}^{++}$ candidates $\Rightarrow N(\Xi_{cc}^{++})$ measured in Run 3 in the 2024 data-taking period (<span class="text-red-600 font-semibold">Preliminary</span>):
+
+
+- Initially performed with Run 2 (2018) data,
+
+- In Run 2, there was a hardware L0 trigger which cut on $E_{T}$ and muon $p_{T}$, which threw away low-$p_{T}$ charm final-state particles.
+
+- After a selection process, ML fits performed in bins of $N_\text{Charged}$ used to extract the raw yields (e.g. $N(\Xi_{cc}^{++}), N(\Lambda_c^{+}), N(\Xi_c^{+})$) $\rightarrow$ quite low yields(<span class="text-red-600 font-semibold">Preliminary</span>):
+
+<!-- the Run 2 Λc+ mode fit (both L0 trigger categories combined) on the left; on click it splits
+     into the five N_Charged bins of the simultaneous fit, laid out like the Run 3 split on the next slide.
+     Plots cut from Xicc2LcKPiPi_Data_combined_Mass_fit.jpg and
+     Xicc2LcKPiPi_combined_bin_mass_fits_Xicc_OWNPV_NDOF_nbins_5.jpg; bins are [17,81) [81,105) [105,125) [125,151) [151,301) -->
+<div class="run2-yields">
+<div class="fit-split" :class="{ on: $clicks >= 1 }">
+<div class="lead">
+<div class="hd">
+
+e.g. $\Xi_{cc}^{++} \to \Lambda_c^{+} K^-\pi^+\pi^+$
+
+</div>
+<div class="relative">
+<img src="./images/run2-lc-fit-full.png" alt="Run 2 mass fit of the Ξcc++ → Λc+K−π+π+ candidates" class="full" />
+<!-- the total yield of this fit, as on the Run 3 slide -->
+<div class="fit-total">
+<span>total</span>
+644 ± 39
+</div>
+</div>
+</div>
+<svg class="fan" width="90" height="255" viewBox="0 0 90 255" aria-hidden="true">
+  <path style="--i:0" d="M2,140 C45,140 45,46 80,46" pathLength="1" />
+  <path style="--i:1" d="M2,140 C45,140 45,93 80,93" pathLength="1" />
+  <path style="--i:2" d="M2,140 C45,140 45,140 80,140" pathLength="1" />
+  <path style="--i:3" d="M2,140 C45,140 45,187 80,187" pathLength="1" />
+  <path style="--i:4" d="M2,140 C45,140 45,234 80,234" pathLength="1" />
+  <polygon style="--i:0" points="88,46 79,41.5 79,50.5" />
+  <polygon style="--i:1" points="88,93 79,88.5 79,97.5" />
+  <polygon style="--i:2" points="88,140 79,135.5 79,144.5" />
+  <polygon style="--i:3" points="88,187 79,182.5 79,191.5" />
+  <polygon style="--i:4" points="88,234 79,229.5 79,238.5" />
+</svg>
+<div class="rows">
+<div class="hd">
+
+$N_\text{Charged}$
+
+</div>
+<div class="hd">fit in each bin</div>
+<div class="hd">
+
+$N(\Xi_{cc}^{++})$
+
+</div>
+<div class="range" style="--i:0">17 – 80</div>
+<img src="./images/run2-lc-fit-bin1.png" alt="Fit for N_Charged 17 to 80" style="--i:0" />
+<div class="yield" style="--i:0">131 ± 18</div>
+<div class="range" style="--i:1">81 – 104</div>
+<img src="./images/run2-lc-fit-bin2.png" alt="Fit for N_Charged 81 to 104" style="--i:1" />
+<div class="yield" style="--i:1">125 ± 17</div>
+<div class="range" style="--i:2">105 – 124</div>
+<img src="./images/run2-lc-fit-bin3.png" alt="Fit for N_Charged 105 to 124" style="--i:2" />
+<div class="yield" style="--i:2">128 ± 15</div>
+<div class="range" style="--i:3">125 – 150</div>
+<img src="./images/run2-lc-fit-bin4.png" alt="Fit for N_Charged 125 to 150" style="--i:3" />
+<div class="yield" style="--i:3">132 ± 15</div>
+<div class="range" style="--i:4">151 – 300</div>
+<img src="./images/run2-lc-fit-bin5.png" alt="Fit for N_Charged 151 to 300" style="--i:4" />
+<div class="yield" style="--i:4">132 ± 15</div>
+</div>
+</div>
+</div>
+
+<style>
+/* laid out like the Run 3 split, but a little shorter to fit under the three bullets:
+   the full fit has its label above it, and the fan starts at the middle bin */
+.run2-yields p { margin: 0; }
+.run2-yields .fit-split { margin-top: 0.5rem; }
+.run2-yields .fit-split .lead .hd { height: 20px; margin-bottom: 4px; white-space: nowrap; }
+.run2-yields .fit-split .full { height: 231px; }
+.run2-yields .fit-split .rows { grid-template-rows: 20px repeat(5, 42px); row-gap: 5px; }
+.run2-yields .fit-split .rows img { height: 42px; }
+</style>
+
+<!--
+[60 seconds]
+-->
+
+---
+clicks: 1
+---
+
+# Run 3 Measurement
+
+<!-- reminder of which part of the ratio this slide measures: the orange box from slide 8 -->
+<div class="absolute top-[112px] right-5 text-base">
+<div class="ratio-box yields">
+
+$\displaystyle \frac{N(\Xi_{cc}^{++})}{N(\Lambda_c^{+}\ \text{or}\ \Xi_c^{+})}$
+
+</div>
+</div>
+
+- With Run 3, came the elimination of the L0 trigger systems,
+- Also came with an increase to the integrated luminosity (roughly $5\times$ the $pp$ collisions). 
+
+- Perform a maximum liklihood (ML) fit in bins of $N_\text{Charged}$ :
+
+e.g. ML fit of $\Xi_{cc}^{++} \to \Lambda_c^{+} K^-\pi^+\pi^+$ candidates $\Rightarrow N(\Xi_{cc}^{++})$ measured in Run 3 in just the 2024 data-taking period (<span class="text-red-600 font-semibold">Preliminary</span>):
 
 <!-- the full fit on the left; on click it splits into the five N_Charged bins on the right.
      Bin panels are the main plots cut from Xicc2LcKPiPi_all_bin_mass_fits_Hcc_nPV_Tracks_nbins_5.pdf
      (same mass range, 3450-3750 MeV); bins are [3.5,51.5) [51.5,67.5) [67.5,83.5) [83.5,103.5) [103.5,318.5) -->
 <div class="fit-split" :class="{ on: $clicks >= 1 }">
+<div class="relative">
 <img src="./images/xicc-fit-full.png" alt="Mass fit of all the Ξcc++ candidates" class="full" />
-<svg class="fan" width="90" height="270" viewBox="0 0 90 270" aria-hidden="true">
-  <path style="--i:0" d="M2,148 C45,148 45,48 80,48" pathLength="1" />
-  <path style="--i:1" d="M2,148 C45,148 45,98 80,98" pathLength="1" />
-  <path style="--i:2" d="M2,148 C45,148 45,148 80,148" pathLength="1" />
-  <path style="--i:3" d="M2,148 C45,148 45,198 80,198" pathLength="1" />
-  <path style="--i:4" d="M2,148 C45,148 45,248 80,248" pathLength="1" />
-  <polygon style="--i:0" points="88,48 79,43.5 79,52.5" />
-  <polygon style="--i:1" points="88,98 79,93.5 79,102.5" />
-  <polygon style="--i:2" points="88,148 79,143.5 79,152.5" />
-  <polygon style="--i:3" points="88,198 79,193.5 79,202.5" />
-  <polygon style="--i:4" points="88,248 79,243.5 79,252.5" />
+<!-- the total yield of the full fit, in the empty corner left of the peak -->
+<div class="fit-total">
+<span>total</span>
+9832 ± 256
+</div>
+</div>
+<svg class="fan" width="90" height="245" viewBox="0 0 90 245" aria-hidden="true">
+  <path style="--i:0" d="M2,135 C45,135 45,45 80,45" pathLength="1" />
+  <path style="--i:1" d="M2,135 C45,135 45,90 80,90" pathLength="1" />
+  <path style="--i:2" d="M2,135 C45,135 45,135 80,135" pathLength="1" />
+  <path style="--i:3" d="M2,135 C45,135 45,180 80,180" pathLength="1" />
+  <path style="--i:4" d="M2,135 C45,135 45,225 80,225" pathLength="1" />
+  <polygon style="--i:0" points="88,45 79,40.5 79,49.5" />
+  <polygon style="--i:1" points="88,90 79,85.5 79,94.5" />
+  <polygon style="--i:2" points="88,135 79,130.5 79,139.5" />
+  <polygon style="--i:3" points="88,180 79,175.5 79,184.5" />
+  <polygon style="--i:4" points="88,225 79,220.5 79,229.5" />
 </svg>
 <div class="rows">
 <div class="hd">
@@ -541,51 +689,20 @@ $N(\Xi_{cc}^{++})$
 </div>
 </div>
 
-<style>
-.fit-split {
-  display: flex;
-  align-items: flex-start;
-  justify-content: center;
-  gap: 8px;
-  margin-top: 0.4rem;
-}
-.fit-split .full { height: 270px; }
-.fit-split .rows {
-  display: grid;
-  grid-template-columns: auto auto auto;
-  grid-template-rows: 20px repeat(5, 44px);
-  row-gap: 6px;
-  column-gap: 10px;
-  align-items: center;
-}
-.fit-split .rows img { height: 44px; border: 1px solid #ddd; }
-.fit-split .rows p { margin: 0; }
-.fit-split .hd { font-size: 0.85rem; font-weight: 600; text-align: center; opacity: 0.75; }
-.fit-split .range { font-size: 0.95rem; text-align: right; font-variant-numeric: tabular-nums; }
-.fit-split .yield { font-size: 0.95rem; font-weight: 600; color: #e0662b; font-variant-numeric: tabular-nums; }
+<!--
+the .fit-split styles (full fit → arrows → bins, and the .fit-total label) are in style.css, as the Run 2 slide uses them too
+-->
 
-/* hidden until the click; then the arrows draw out and the bins slide in one by one */
-.fit-split .fan path {
-  fill: none;
-  stroke: #6b7280;
-  stroke-width: 2;
-  stroke-dasharray: 1;
-  stroke-dashoffset: 1;
-  transition: stroke-dashoffset 0.5s ease-out calc(var(--i) * 0.08s);
-}
-.fit-split .fan polygon { fill: #6b7280; opacity: 0; transition: opacity 0.2s calc(0.4s + var(--i) * 0.08s); }
-.fit-split .rows > * {
-  opacity: 0;
-  transform: translateX(-10px);
-  transition: opacity 0.4s ease-out, transform 0.4s ease-out;
-  transition-delay: calc(0.35s + var(--i, 0) * 0.08s);
-}
-.fit-split.on .fan path { stroke-dashoffset: 0; }
-.fit-split.on .fan polygon { opacity: 1; }
-.fit-split.on .rows > * { opacity: 1; transform: none; }
+<style>
+/* a little shorter than the default split so it clears the footer under the three bullets */
+.fit-split .full { height: 245px; }
+.fit-split .rows { grid-template-rows: 20px repeat(5, 40px); row-gap: 5px; }
+.fit-split .rows img { height: 40px; }
 </style>
 
-
+<!--
+[20 seconds]
+-->
 
 ---
 
@@ -649,7 +766,7 @@ e.g. $\Lambda_c^+$ (2018): binned $\text{Rec}/\text{Gen}$ from simulation (black
 <div class="proj">
 <div class="hd" style="left: 18.8%">
 
-$p_T$
+$log_{10}(p_T)$
 
 </div>
 <div class="hd" style="left: 52.2%">
@@ -718,9 +835,13 @@ $N_\text{Long Tracks}$ (occupancy)
 }
 </style>
 
+<!--
+[60 seconds]
+-->
+
 ---
 
-# Conclusion
+# Summary
 
 <!-- where the measurement stands, left to right (colours as on The Plan: orange = yields, blue = efficiency) -->
 <div class="road">
@@ -738,7 +859,7 @@ Mass fits in bins of $N_\text{Charged}$ (also $N_\text{Forward}$ and $N_\text{Ba
 
 **Reconstruction efficiency**
 
-Waiting for more Run 2 and 3 simulation to complete this step
+Waiting for more Run 2 and 3 simulation to complete/refine this step
 
 </div>
 <svg class="arr" width="40" height="14" viewBox="0 0 40 14" aria-hidden="true"><path d="M0,7H32" /><polygon points="40,7 30,2 30,12" /></svg>
@@ -795,5 +916,6 @@ $R$ vs $N_\text{Charged}$ $\Rightarrow$ which mechanism dominates?
 }
 </style>
 
-
-
+<!--
+[30 seconds]
+-->

@@ -7,3 +7,5 @@ dist
 components.d.ts
 # old PDF export of the slides (not needed for the site)
 slides-export.pdf
+# full-size original of the slide 6 video (the slides use the trimmed, compressed lhcb-detector.webm)
+images/lhcb-detector-original.webm

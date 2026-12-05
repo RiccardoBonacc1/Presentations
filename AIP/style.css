@@ -7,3 +7,94 @@
   margin-top: -0.4em;
   margin-bottom: -0.4em;
 }
+
+/* The coloured ratio boxes from "The Measurement" (slide 8), also reused as a
+   reminder in the corner of later slides: grey = cross sections, orange = measured
+   yields, blue = reconstruction efficiency. A .ratio-tag inside a box is the label
+   written under it. */
+.ratio-box {
+  position: relative;
+  padding: 0.1rem 0.9rem;
+  border: 2px solid var(--box);
+  border-radius: 0.6rem;
+  background: color-mix(in srgb, var(--box) 8%, transparent);
+}
+.ratio-box p { margin: 0; }
+.ratio-box.xsec { --box: #4b5563; }
+.ratio-box.yields { --box: #e0662b; }
+.ratio-box.eff { --box: #2f5fd6; }
+.ratio-tag {
+  position: absolute;
+  top: 100%;
+  left: 50%;
+  transform: translateX(-50%);
+  margin-top: 0.2rem;
+  white-space: nowrap;
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: var(--box);
+}
+
+/* A full mass fit that splits into its multiplicity bins (the Run 2 and Run 3 yield
+   slides): <div class="fit-split" :class="{ on: $clicks >= 1 }"> holding the full
+   fit (img.full), an svg.fan of arrows, and a .rows grid of
+   range | bin fit | yield. The arrows and bins appear when .on is added. */
+.fit-split {
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+  gap: 8px;
+  margin-top: 0.4rem;
+}
+.fit-split .full { height: 270px; }
+.fit-split .rows {
+  display: grid;
+  grid-template-columns: auto auto auto;
+  grid-template-rows: 20px repeat(5, 44px);
+  row-gap: 6px;
+  column-gap: 10px;
+  align-items: center;
+}
+.fit-split .rows img { height: 44px; border: 1px solid #ddd; }
+.fit-split .rows p, .fit-split .hd p { margin: 0; }
+.fit-split .hd { font-size: 0.85rem; font-weight: 600; text-align: center; opacity: 0.75; }
+.fit-split .range { font-size: 0.95rem; text-align: right; font-variant-numeric: tabular-nums; }
+.fit-split .yield { font-size: 0.95rem; font-weight: 600; color: #e0662b; font-variant-numeric: tabular-nums; }
+
+/* hidden until the click; then the arrows draw out and the bins slide in one by one */
+.fit-split .fan path {
+  fill: none;
+  stroke: #6b7280;
+  stroke-width: 2;
+  stroke-dasharray: 1;
+  stroke-dashoffset: 1;
+  transition: stroke-dashoffset 0.5s ease-out calc(var(--i) * 0.08s);
+}
+/* the total yield written on the full fit: <div class="relative"><img class="full" />
+   <div class="fit-total"><span>total</span>9832 ± 256</div></div> */
+.fit-total {
+  position: absolute;
+  left: 15%;
+  top: 7%;
+  padding: 0 0.3rem;
+  border-radius: 0.3rem;
+  background: rgba(255, 255, 255, 0.85);
+  color: #e0662b;
+  font-size: 0.95rem;
+  font-weight: 600;
+  line-height: 1.25;
+  text-align: center;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+.fit-total span { display: block; font-size: 0.75rem; color: #6b7280; }
+.fit-split .fan polygon { fill: #6b7280; opacity: 0; transition: opacity 0.2s calc(0.4s + var(--i) * 0.08s); }
+.fit-split .rows > * {
+  opacity: 0;
+  transform: translateX(-10px);
+  transition: opacity 0.4s ease-out, transform 0.4s ease-out;
+  transition-delay: calc(0.35s + var(--i, 0) * 0.08s);
+}
+.fit-split.on .fan path { stroke-dashoffset: 0; }
+.fit-split.on .fan polygon { opacity: 1; }
+.fit-split.on .rows > * { opacity: 1; transform: none; }
